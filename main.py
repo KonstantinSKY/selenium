@@ -36,7 +36,7 @@ class Login(Page):
         pass
 
 
-if __name__ == '__main__':
+
     driver = webdriver.Chrome()  # Optional argument, if not specified will search path.
     driver.get('https://www.google.com/')
     login_page = Login(driver)

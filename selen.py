@@ -68,8 +68,7 @@ class Selen:
 
     @move_perform
     def send_key(self):
-        # self.act_chain.click(self.element)
-        print("DATA:", self.data)
+        self.act_chain.click(self.element)
         self.act_chain.send_keys(self.data)
 
     def print_arg(self):
